@@ -7,12 +7,11 @@ const jsonLd = {
   alternateName: ['All-on-4', 'Full Arch Implants', 'Same Day Teeth', 'Teeth in a Day'],
   description:
     'Advanced 5-in-1 same-day implant protocol combining 3D CBCT-guided surgery, digital bite-force analysis, and in-house digital lab for immediate provisional restoration. Performed by Harvard-trained Dr. James Ho at Palo Alto Advanced Dentists.',
-  procedureType: 'Surgical',
   followUp: 'Implant integration monitoring over 3–6 months. Final crown placed after osseointegration.',
   preparation: '3D CBCT scan, digital bite analysis, virtual surgical planning. No general anesthesia required.',
   howPerformed:
     'Computer-guided implant placement using 3D CBCT-derived surgical guide. Extraction, socket preservation, sinus lift (if needed), implant fixture placement, and same-day provisional crown in a single appointment.',
-  medicalSpecialty: 'Dentistry',
+  medicalSpecialty: { '@type': 'MedicalSpecialty', name: 'Dentistry' },
   recognizingAuthority: { '@type': 'Organization', name: 'American Academy of Implant Dentistry' },
   study: {
     '@type': 'MedicalStudy',
@@ -21,7 +20,7 @@ const jsonLd = {
   performer: {
     '@type': 'Dentist',
     name: 'Dr. James Ho, DMD, MPH',
-    alumniOf: 'Harvard School of Dental Medicine',
+    alumniOf: { '@type': 'EducationalOrganization', name: 'Harvard School of Dental Medicine' },
     address: {
       '@type': 'PostalAddress',
       streetAddress: '4191 El Camino Real',
@@ -35,9 +34,9 @@ const jsonLd = {
 }
 
 export const metadata: Metadata = {
-  title: 'Dental Implants Palo Alto | Same-Day & Full-Arch Implants — 3D CBCT Guided',
+  title: 'Same-Day Dental Implants Palo Alto | 3D CBCT Guided',
   description:
-    'Dental implants in Palo Alto, CA — same-day placement with 3D CBCT-guided surgery. Harvard-trained Dr. James Ho performs All-on-4 and full-arch implants using digital bite analysis. Serving Silicon Valley since 2005.',
+    'Dental implants in Palo Alto, CA — same-day placement with 3D CBCT-guided surgery. Harvard-trained Dr. James Ho performs All-on-4 and full-arch implants.',
   keywords: [
     'full mouth dental implants palo alto',
     'all on 4 implants silicon valley',
@@ -56,6 +55,15 @@ export const metadata: Metadata = {
     description:
       'All-on-4 and 5-in-1 same-day implant protocol with 3D CBCT-guided surgery. Harvard-trained Dr. James Ho, Palo Alto CA. Walk in, walk out with a smile.',
     url: 'https://www.paloaltoadvanceddentists.com/services/implants',
+    type: 'website',
+    images: [
+      {
+        url: '/palo alto logo.png',
+        width: 1600,
+        height: 900,
+        alt: 'Palo Alto Advanced Dentists',
+      },
+    ],
   },
 }
 

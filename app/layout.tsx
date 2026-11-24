@@ -15,12 +15,13 @@ const newsreader = Newsreader({
 
 const jsonLd = {
   '@context': 'https://schema.org',
-  '@type': ['Dentist', 'LocalBusiness', 'MedicalBusiness'],
+  '@type': 'Dentist',
   '@id': 'https://www.paloaltoadvanceddentists.com/#dentist',
   name: 'Palo Alto Advanced Dentists',
   alternateName: 'PAAD',
   url: 'https://www.paloaltoadvanceddentists.com',
-  logo: 'https://www.paloaltoadvanceddentists.com/polo%20alto%20logo.jpg',
+  logo: 'https://www.paloaltoadvanceddentists.com/palo%20alto%20logo.png',
+  image: 'https://www.paloaltoadvanceddentists.com/palo%20alto%20logo.png',
   description:
     "Palo Alto's one-stop dental practice led by Harvard-trained Dr. James Ho. Same-day implants, Invisalign Elite, PINHOLE surgery, veneers, root canals, and preventive care — all under one roof since 2005.",
   telephone: '+16503244900',
@@ -37,12 +38,6 @@ const jsonLd = {
     latitude: 37.4082,
     longitude: -122.1287,
   },
-  memberOf: [
-    {
-      '@type': 'Organization',
-      name: 'Harvard School of Dental Medicine Alumnus',
-    },
-  ],
   hasMap: 'https://maps.google.com/?q=4191+El+Camino+Real+Palo+Alto+CA+94306',
   openingHoursSpecification: [
     {
@@ -78,9 +73,9 @@ const jsonLd = {
   },
   aggregateRating: {
     '@type': 'AggregateRating',
-    ratingValue: '5',
-    bestRating: '5',
-    ratingCount: '150',
+    ratingValue: 5,
+    bestRating: 5,
+    ratingCount: 150,
   },
   sameAs: [
     'https://www.facebook.com/paloaltoadvanceddentists',
@@ -107,7 +102,7 @@ export const metadata: Metadata = {
     template: '%s | Palo Alto Advanced Dentists',
   },
   description:
-    "Harvard-trained Dr. James Ho (DMD, MPH) offers same-day dental implants, Invisalign Elite, cosmetic dentistry & PINHOLE Surgery in Palo Alto, CA. Palo Alto's trusted family dental practice since 2005.",
+    "Harvard-trained Dr. James Ho offers same-day implants, Invisalign Elite, cosmetic dentistry & PINHOLE Surgery in Palo Alto, CA. Trusted since 2005.",
   keywords: [
     'Palo Alto dentist',
     'dentist in Palo Alto CA',
@@ -144,12 +139,12 @@ export const metadata: Metadata = {
     siteName: 'Palo Alto Advanced Dentists',
     title: 'Palo Alto Dentist | Implants, Invisalign & PINHOLE Surgery',
     description:
-      "Harvard-trained Dr. James Ho (DMD, MPH) offers same-day dental implants, Invisalign Elite, cosmetic dentistry & PINHOLE Surgery in Palo Alto, CA. Palo Alto's trusted family dental practice since 2005.",
+      "Harvard-trained Dr. James Ho offers same-day implants, Invisalign Elite, cosmetic dentistry & PINHOLE Surgery in Palo Alto, CA. Trusted since 2005.",
     images: [
       {
-        url: '/polo%20alto%20logo.jpg',
-        width: 1200,
-        height: 630,
+        url: '/palo alto logo.png',
+        width: 1600,
+        height: 900,
         alt: 'Palo Alto Advanced Dentists',
       },
     ],

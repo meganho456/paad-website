@@ -12,6 +12,15 @@ export const metadata: Metadata = {
     description:
       'The terms governing your use of the Palo Alto Advanced Dentists website.',
     url: 'https://www.paloaltoadvanceddentists.com/terms',
+    type: 'website',
+    images: [
+      {
+        url: '/palo alto logo.png',
+        width: 1600,
+        height: 900,
+        alt: 'Palo Alto Advanced Dentists',
+      },
+    ],
   },
   robots: {
     index: true,

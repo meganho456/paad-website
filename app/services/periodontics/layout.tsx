@@ -5,10 +5,8 @@ const jsonLd = {
   '@type': 'MedicalProcedure',
   name: 'Periodontal Disease Treatment',
   description: 'Comprehensive gum disease treatment in Palo Alto, CA. Scaling and root planing, laser periodontal therapy, PINHOLE Surgical Technique for gum recession, osseous surgery, bone grafting, and periodontal maintenance. Treating gingivitis through advanced periodontitis.',
-  procedureType: 'Therapeutic',
-  bodyLocation: 'Gums and Periodontal Tissue',
   preparation: 'Comprehensive periodontal examination including digital X-rays, full-mouth pocket depth charting, and bone loss assessment.',
-  followup: 'Periodontal maintenance every 3–4 months. Ongoing monitoring of pocket depths and bone levels.',
+  followUp: 'Periodontal maintenance every 3–4 months. Ongoing monitoring of pocket depths and bone levels.',
   performer: {
     '@type': 'Dentist',
     name: 'Dr. James Ho, DMD, MPH',
@@ -32,8 +30,8 @@ const jsonLd = {
 
 export const metadata: Metadata = {
   alternates: { canonical: 'https://www.paloaltoadvanceddentists.com/services/periodontics' },
-  title: 'Gum Disease Treatment Palo Alto | Periodontal Therapy | Scaling & Root Planing',
-  description: 'Expert periodontal disease treatment in Palo Alto, CA. Gingivitis, periodontitis, scaling and root planing, laser gum therapy, gum recession reversal with PINHOLE technique. Certified specialist. Call (650) 324-4900.',
+  title: 'Gum Disease Treatment Palo Alto | Periodontal Therapy',
+  description: 'Expert gum disease treatment in Palo Alto, CA. Scaling and root planing, laser therapy, PINHOLE recession reversal, and maintenance. Call (650) 324-4900.',
   keywords: [
     'gum disease treatment Palo Alto', 'periodontal disease Palo Alto', 'periodontist Palo Alto',
     'scaling root planing Palo Alto', 'deep cleaning teeth Palo Alto', 'gingivitis treatment',
@@ -45,6 +43,15 @@ export const metadata: Metadata = {
     title: 'Gum Disease Treatment in Palo Alto — Periodontal Therapy | PAAD',
     description: 'Comprehensive periodontal care at Palo Alto Advanced Dentists. From gingivitis to advanced periodontitis — scaling, laser therapy, PINHOLE gum recession reversal, and long-term maintenance.',
     url: 'https://www.paloaltoadvanceddentists.com/services/periodontics',
+    type: 'website',
+    images: [
+      {
+        url: '/palo alto logo.png',
+        width: 1600,
+        height: 900,
+        alt: 'Palo Alto Advanced Dentists',
+      },
+    ],
   },
 }
 

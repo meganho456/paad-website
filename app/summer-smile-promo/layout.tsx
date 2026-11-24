@@ -72,7 +72,7 @@ const faqJsonLd = {
 }
 
 export const metadata: Metadata = {
-  title: 'End-of-Year Smile Event | Invisalign + Whitening Special',
+  title: { absolute: 'End-of-Year Smile Event | Invisalign + Whitening Special' },
   description:
     'Free Zoom whitening with Invisalign, or $150 off standalone whitening. Limited offer — book by Dec 31. Palo Alto Advanced Dentists. Call (650) 324-4900.',
   alternates: {
@@ -83,6 +83,15 @@ export const metadata: Metadata = {
     description:
       'Complimentary Zoom whitening with Invisalign, or $150 off standalone whitening. Valid for consultations by Dec 31. Palo Alto, CA.',
     url: 'https://www.paloaltoadvanceddentists.com/summer-smile-promo',
+    type: 'website',
+    images: [
+      {
+        url: '/palo alto logo.png',
+        width: 1600,
+        height: 900,
+        alt: 'Palo Alto Advanced Dentists',
+      },
+    ],
   },
 }
 

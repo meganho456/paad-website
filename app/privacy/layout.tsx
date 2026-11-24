@@ -12,6 +12,15 @@ export const metadata: Metadata = {
     description:
       'How Palo Alto Advanced Dentists collects, uses, and protects your personal information.',
     url: 'https://www.paloaltoadvanceddentists.com/privacy',
+    type: 'website',
+    images: [
+      {
+        url: '/palo alto logo.png',
+        width: 1600,
+        height: 900,
+        alt: 'Palo Alto Advanced Dentists',
+      },
+    ],
   },
   robots: {
     index: true,

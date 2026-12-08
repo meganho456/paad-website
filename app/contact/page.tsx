@@ -354,10 +354,16 @@ export default function ContactPage() {
                         <Phone className="w-4 h-4 text-brand-500" />
                       </div>
                       <div>
-                        <a href="tel:6503244900" className="font-semibold text-navy-900 text-sm hover:text-brand-600 transition-colors">
-                          (650) 324-4900
-                        </a>
-                        <p className="text-navy-700/50 text-xs mt-0.5">Call or text</p>
+                        <p className="text-sm">
+                          <span className="text-navy-700/50">Call </span>
+                          <a href="tel:6503244900" className="font-semibold text-navy-900 hover:text-brand-600 transition-colors">
+                            (650) 324-4900
+                          </a>
+                        </p>
+                        <p className="text-sm mt-0.5">
+                          <span className="text-navy-700/50">Text </span>
+                          <span className="font-semibold text-navy-900">(650) 334-0799</span>
+                        </p>
                       </div>
                     </li>
                     <li className="flex gap-3.5">

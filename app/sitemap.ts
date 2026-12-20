@@ -51,5 +51,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/services/tooth-extraction`,      lastModified, changeFrequency: 'monthly', priority: 0.75 },
     { url: `${base}/services/what-is-periodontal-disease`,   lastModified, changeFrequency: 'monthly', priority: 0.75 },
     { url: `${base}/summer-smile-promo`,             lastModified, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${base}/ppo-dentist-palo-alto-mountain-view`, lastModified, changeFrequency: 'weekly', priority: 0.85 },
   ]
 }
